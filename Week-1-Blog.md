@@ -1,7 +1,7 @@
 ## [Components](https://itp.nyu.edu/physcomp/labs/components/)
 
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7114.JPG" width="450" height="300">
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7115.JPG" width="450" height="300">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7114.JPG" width="400" height="250">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7115.JPG" width="400" height="250">
 
 ## [Setting up a breadboard](https://itp.nyu.edu/physcomp/labs/breadboard/)
 
