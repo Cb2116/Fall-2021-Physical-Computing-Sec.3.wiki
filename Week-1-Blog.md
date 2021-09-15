@@ -1,11 +1,11 @@
 ## [Components](https://itp.nyu.edu/physcomp/labs/components/)
 
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7114.JPG" width="550" height="350">
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7115.JPG" width="550" height="350">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7114.JPG" width="500" height="350">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7115.JPG" width="500" height="350">
 
 ## [Setting up a breadboard](https://itp.nyu.edu/physcomp/labs/breadboard/)
 
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7116.JPG" width="550" height="350">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7116.JPG" width="500" height="350">
 <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/IMG_7126.JPG" width="350" height="350">
 
 **I used the power connector and Arduino as the power supply and power the breadboard, which made the LED light up.**
