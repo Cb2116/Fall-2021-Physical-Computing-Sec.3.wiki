@@ -41,3 +41,7 @@
 <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E6%8C%89%E9%92%AE%E9%95%BF%E6%8C%89%E7%9F%AD%E6%8C%89.png" width="500" height="550"> 
 
 ![](https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/1%2013.GIF)
+
+# Conclusion
+
+I don’t think I found any difficulty in this week’s labs. Due to some discrepancies between my Arduino and my computer, I can only run the program I wrote on my friend's computer, and I will fix this problem as soon as possible! Due to the lack of FSR on the floor, I did not do any FSR labs. I will complete the remaining labs this week.
