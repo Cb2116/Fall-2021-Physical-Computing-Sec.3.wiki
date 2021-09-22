@@ -18,6 +18,8 @@
 
 ## Add a pushbutton
 
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/IMG_7677.JPG" width="700" height="500"> 
+
 ## Program the Microcontroller to Read the Pushbutton’s State Change
 
 <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E6%99%AE%E9%80%9A%E6%8C%89%E6%8C%89%E9%92%AE.png" width="500" height="550"> 
