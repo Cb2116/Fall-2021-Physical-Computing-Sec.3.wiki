@@ -1,4 +1,4 @@
-# Digital Input and Output with an Arduino
+# [Digital Input and Output with an Arduino](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/digital-input-and-output-with-an-arduino/)
 
 ## Add a Digital Input (a Pushbutton) + Add Digital Outputs (LEDs)
 
@@ -8,7 +8,7 @@
 
 <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%94%B9%E5%8F%98%E7%81%AF%E6%B3%A1.png" width="500" height="550"> 
 
-# Analog In with an Arduino
+# [Analog In with an Arduino](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/analog-in-with-an-arduino/)
 
 ## Add a Potentiometer and LED
 
@@ -18,7 +18,7 @@
 
 <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E8%B0%83%E8%8A%82%E5%99%A8%E6%94%B9%E5%8F%98%E7%81%AF%E6%B3%A1.png" width="500" height="550"> 
 
-# Sensor Change Detection
+# [Sensor Change Detection](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/lab-sensor-change-detection/)
 
 ## Add a pushbutton
 
