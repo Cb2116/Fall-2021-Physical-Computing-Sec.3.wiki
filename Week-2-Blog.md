@@ -1,10 +1,10 @@
 # Digital Input and Output with an Arduino
 
-
-
 ## Add a Digital Input (a Pushbutton) + Add Digital Outputs (LEDs)
 
 ## Program the Arduino
+
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%94%B9%E5%8F%98%E7%81%AF%E6%B3%A1.png" width="500" height="550"> 
 
 # Analog In with an Arduino
 
@@ -12,10 +12,18 @@
 
 ## Program the Module
 
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E8%B0%83%E8%8A%82%E5%99%A8%E6%94%B9%E5%8F%98%E7%81%AF%E6%B3%A1.png" width="500" height="550"> 
+
 # Sensor Change Detection
 
 ## Program the Microcontroller to Read the Pushbutton’s State Change
 
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E6%99%AE%E9%80%9A%E6%8C%89%E6%8C%89%E9%92%AE.png" width="500" height="550"> 
+
 ## Count Button Presses
 
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E6%8C%89%E9%92%AE%E8%AE%A1%E6%95%B0.png" width="500" height="550"> 
+
 ## Long Press, Short Press
+
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week2/%E6%8C%89%E9%92%AE%E9%95%BF%E6%8C%89%E7%9F%AD%E6%8C%89.png" width="500" height="550"> 
