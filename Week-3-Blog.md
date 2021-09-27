@@ -3,23 +3,38 @@
 ## Connect the Sensors and the Speaker
 
 <p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/IMG_7932.JPG" width="500" height="700">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/IMG_7932%202.jpg">
 </p>
 
 ## Check the sensor input range
 
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/range%202.png" width="700" height="500">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/range%201.png" width="700" height="500">
+</p>
 
 ## Play Tones
 
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/Play%20Tones.png" width="500" height="500">
+</p>
+
 ## Play it Loud
 
-
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/IMG_7933%202.jpg">
+</p>
 
 # [Lab: Servo Motor Control with an Arduino](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/servo-motor-control-with-an-arduino/)
 
 ## Connect an Analog Input Sensor and a Servo
 
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/IMG_7931%202.jpg">
+</p>
+
 ## Program the Microcontroller
 
-
-
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/Microcontroller.png" width="500" height="500">
+</p>
