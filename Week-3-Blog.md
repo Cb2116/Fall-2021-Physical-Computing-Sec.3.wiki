@@ -35,6 +35,5 @@
 
 ## Program the Microcontroller
 
-<p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/Microcontroller.png" width="500" height="500">
-</p>
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/Microcontroller.png" width="500" height="500">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/1%202.GIF">
