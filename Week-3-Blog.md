@@ -3,7 +3,7 @@
 ## Connect the Sensors and the Speaker
 
 <p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/IMG_7932.JPG" width="324" height="324">
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/IMG_7932.JPG" width="500" height="700">
 </p>
 
 ## Check the sensor input range
