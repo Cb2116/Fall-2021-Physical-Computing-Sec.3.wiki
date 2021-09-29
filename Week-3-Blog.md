@@ -23,7 +23,7 @@
  <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week3/Play%20Tones.png" width="500" height="500">
 </p>
 
-**By changing the variables in the map() and delay(), I can change the pitch of the speaker.**
+**By changing the variables in the map() and delay(), I can change the pitch of the speaker. tone(pin, frequency, duration)**
 
 ## Play it Loud
 
