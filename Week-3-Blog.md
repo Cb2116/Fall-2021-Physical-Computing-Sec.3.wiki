@@ -25,8 +25,6 @@
 
 **By changing the variables in the map() and delay(), I can change the pitch of the speaker.**
 
-**tone(pin, frequency, duration)**
-
 ## Play it Loud
 
 <p align="center">
@@ -56,4 +54,6 @@ I found that increasing the initial range of the sensor in the map() will make t
 
 ## In Class
 
-If the delay exceeds 30ms, use `int interval = 10;`
+1. If the delay exceeds 30ms, use `int interval = 10;`
+
+2. tone(pin, frequency, duration)
