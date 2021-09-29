@@ -53,3 +53,7 @@
 ## Conclusion
 
 I found that increasing the initial range of the sensor in the map() will make the initial state of the RC Servomotor more stable after power-on. The last variable in the map() can control the maximum angle of rotation of the RC Servomotor.
+
+## In Class
+
+If the delay exceeds 30ms, use `int interval = 10;`
