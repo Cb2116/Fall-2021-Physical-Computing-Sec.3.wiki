@@ -3,4 +3,8 @@
 ## Candy Machine
 
 ### Set Up The Breadboard
-![](https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/Project_1_Sketch_FINAL_FRITZING.png)
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/Project_1_Sketch_FINAL_FRITZING.png" width="700" height="700">
+
+### Final Code
+
+ <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8009.JPG" width="700" height="800">
