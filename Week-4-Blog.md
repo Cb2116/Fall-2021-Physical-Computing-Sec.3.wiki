@@ -25,9 +25,7 @@ Our group made a candy machine (Halloween version). Choose a spider and press, y
 
 <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8020.JPG" width="500" height="500">
 
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8021.JPG" width="500" height="500">
-
-<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8022.JPG" width="500" height="500">
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8021.JPG" width="500" height="500"> <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8022.JPG" width="500" height="500">
 
 <p align="center">
  <a href="https://youtu.be/UoCVgmNhwBI"><img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8032.jpg"></a>
