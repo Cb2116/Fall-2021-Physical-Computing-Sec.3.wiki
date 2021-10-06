@@ -4,7 +4,7 @@
 
 Our group made a candy machine (Halloween version). Choose a spider and press, you may get candy, glitter, or scream! We used [Switches](https://itp.nyu.edu/physcomp/labs/switches/), [Tone Output Using An Arduino](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/tone-output-using-an-arduino/), and [Servo Motor Control with an Arduino](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/servo-motor-control-with-an-arduino/). The proudest part is that we have combined the three separate parts on one breadboard, which allows us to save more space. The part to be improved is the appearance, we desperately need to make it look better!
 
-## Group Members
+### Group Members
 
 Francisco Navas, Yunqi Dong
 
