@@ -17,3 +17,6 @@ Our group made a candy machine (Halloween version). Choose a spider and press, y
 
 ### Final Project
 
+<p align="center">
+ <a href="https://www.youtube.com/watch?v=p9oDlvOV3qs"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"></a>
+</p>
