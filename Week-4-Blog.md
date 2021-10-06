@@ -6,7 +6,9 @@ Our group made a candy machine (Halloween version). Choose a spider and press, y
 
 ### Group Members
 
-Francisco Navas, Yunqi Dong
+`Francisco Navas`
+
+`Yunqi Dong`
 
 ### Set Up The Breadboard
  <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/Project_1_Sketch_FINAL_FRITZING.png" width="700" height="700">
@@ -21,3 +23,8 @@ Francisco Navas, Yunqi Dong
 
 ### Final Project
 
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8020.JPG" width="500" height="500">
+
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8021.JPG" width="500" height="500">
+
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8022.JPG" width="500" height="500">
