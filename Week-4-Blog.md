@@ -10,3 +10,9 @@ Our group made a candy machine (Halloween version). Choose a spider and press, y
 ### Final Code
 
  <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/IMG_8009.JPG" width="700" height="800">
+
+### Sketch
+
+<img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week4/sketch.jpg">
+
+### 
