@@ -57,3 +57,5 @@
 <p align="center">
  <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week5/%E9%97%AE%E9%A2%98.png">
 </p>
+
+**In the process of completing this lab, I found this problem. I don't know why. Sometimes this error occurs when Arduino is run multiple times, and it keeps displaying uploading. It will return to normal after reconnecting the Arduino.**
