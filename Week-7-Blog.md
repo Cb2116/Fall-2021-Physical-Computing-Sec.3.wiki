@@ -24,4 +24,4 @@
  <a href="https://youtu.be/67ZrL9Pfz6o"><img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week7/Galaxy%20Squit%20Game.png"></a>
 </p>
 
-**This project is a game where players collect energy in the galaxy from the first perspective to escape the enemy's chase, just like the Netflix series Squid Game. In this project, I am mainly responsible for the physical stuff and P5 logic, and my group member Persia is mainly responsible for touch design.**
+This project is a game where players collect energy in the galaxy from the first perspective to escape the enemy's chase, just like the Netflix series Squid Game. In this project, I am mainly responsible for the physical stuff and P5 logic, and my group member Persia is mainly responsible for touch design.
