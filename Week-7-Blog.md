@@ -17,3 +17,10 @@
 <p align="">
  <a href="https://drive.google.com/file/d/1mv0VfYfVkaB34K7O8xZQfDEOjrpg9D-I/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week7/Flow%20Control%20Call%20and%20Response%202.png"></a>
 </p>
+
+# Galaxy Squit Game
+
+<p align="">
+ <a href="https://youtu.be/67ZrL9Pfz6o"><img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week7/Galaxy%20Squit%20Game.png"></a>
+</p>
+
