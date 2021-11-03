@@ -21,7 +21,7 @@
 ## Displaying QR Codes
 
 <p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week8/Displaying%20QR%20Codes.gif">
+ <a href="https://drive.google.com/file/d/1zvSdbI4V9C4LSMaz5DzX3BIsJvPjwKTB/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week8/Displaying%20QR%20Codes.gif"></a>
 </p>
 
 # [Lab: SPI Communication With A Digital Potentiometer](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-spi-communication-aith-a-digital-potentiometer/)
