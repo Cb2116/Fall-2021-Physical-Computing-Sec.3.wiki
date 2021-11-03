@@ -26,6 +26,8 @@
 
 # [Lab: SPI Communication With A Digital Potentiometer](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-spi-communication-aith-a-digital-potentiometer/)
 
+Question: For this lab, I followed the instructions step by step, but I don’t know why it failed. I can’t hear the tone fading in and out.
+
 <p align="center">
  <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week8/SPI%20Communication%20With%20A%20Digital%20Potentiometer.JPG">
  <img src="https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images%20week8/SPI%20Communication%20With%20A%20Digital%20Potentiometer.png">
